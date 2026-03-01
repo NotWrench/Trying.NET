@@ -1,0 +1,9 @@
+@Trying_C__HostAddress = http://localhost:5213
+
+GET {{Trying_C__HostAddress}}/health/check
+Accept: text/html
+
+###
+
+GET {{Trying_C__HostAddress}}/welcome?name=Trying%20C%23
+Accept: text/html
